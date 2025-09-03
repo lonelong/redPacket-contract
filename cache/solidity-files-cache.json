@@ -1,0 +1,77 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Administrator\\Desktop\\demo\\0824\\contracts\\RedPacket.sol": {
+      "lastModificationDate": 1756461579827,
+      "contentHash": "97fe8d75ac932d0f0e29081c204a0509",
+      "sourceName": "contracts/RedPacket.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "RedPacket"
+      ]
+    },
+    "C:\\Users\\Administrator\\Desktop\\demo\\0824\\contracts\\RedPacket1.sol": {
+      "lastModificationDate": 1756639964890,
+      "contentHash": "02f20a4d10a48b0a9bb73ffa731f9d7c",
+      "sourceName": "contracts/RedPacket1.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "RedPacket"
+      ]
+    }
+  }
+}
